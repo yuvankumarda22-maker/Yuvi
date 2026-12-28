@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yuvan Kumar D A | Mechanical Engineering Student</title>
+<meta name="description" content="Final-year mechanical engineering student at CEG: CNC, CAD/CAM, simulation, projects and certificates.">
+<meta property="og:title" content="Yuvan Kumar D A | Mechanical Engineering Student">
+<meta property="og:description" content="Projects, skills and certificates.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Rubik:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:hsl(30 22% 95%);--card:hsl(30 30% 98%);--ink:#292624;--soft:#6e6760;--line:#e2dcd4;--gold:#d9a326;--gold-ink:#8a6410;--serif:"Playfair Display",Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:56px}
+body{background:var(--bg);color:var(--ink);font:300 16px/1.75 Rubik,system-ui,sans-serif;overflow-wrap:anywhere}
+a{color:inherit;text-decoration-color:var(--gold);text-underline-offset:5px}
+img{max-width:100%;display:block}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;z-index:20;background:var(--card);padding:8px}
+header{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line);display:flex;justify-content:center;gap:28px;padding:14px;font-size:14px}
+header a{text-decoration:none;color:var(--soft);white-space:nowrap}header a:hover{color:var(--ink)}
+.side{position:fixed;left:28px;top:50%;transform:translateY(-50%);font-family:var(--serif);font-size:14px}
+.side a{display:block;padding:3px 0;text-decoration:none;color:var(--soft)}
+.side a::before{content:"✦";margin-right:12px;color:#c4bdb4}
+.side a.on{font-style:italic;color:var(--ink)}.side a.on::before{color:var(--gold)}
+main{max-width:760px;margin:0 auto;padding:0 22px}
+section{padding:72px 0;border-bottom:1px solid var(--line)}
+#intro{min-height:88svh;display:flex;flex-direction:column;justify-content:center;text-align:center}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.2}
+h1{font-size:clamp(19px,3.9vw,25px);line-height:1.8;text-wrap:balance}
+h1 em{color:var(--gold)}
+h1 img{display:inline-block;width:1em;height:1em;object-fit:cover;border-radius:10px;vertical-align:-.12em;animation:float 4s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-6px)}}
+h2{font-size:34px;margin-bottom:26px}h2::before{content:"✦ ";color:var(--gold);font-size:.6em;vertical-align:middle}
+h3{font-size:23px}
+.contacts{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 30px;margin-top:40px;font:italic 18px var(--serif);color:var(--soft)}
+.row{display:grid;grid-template-columns:150px 1fr;gap:20px;padding:22px 0;border-top:1px solid var(--line)}
+.meta{color:var(--gold-ink);font-size:14px}
+.soft{color:var(--soft)}
+.photos{display:flex;gap:10px;margin:14px 0;flex-wrap:wrap}
+.photos button{width:104px;height:78px;border:0;padding:0;border-radius:8px;overflow:hidden;cursor:zoom-in;background:var(--line)}
+.photos img,.cert img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.photos button:hover img{transform:scale(1.08)}
+.certs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:18px}
+.cert{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;text-align:left;font:inherit;color:inherit;cursor:pointer}
+.cert .shot{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;background:#fff;color:var(--soft)}
+.cert img{object-fit:contain}
+.cert .txt{display:block;padding:14px}.cert .txt>*{display:block}.cert b{font:400 18px/1.3 var(--serif)}
+form{display:grid;gap:12px}
+input,textarea{font:inherit;padding:12px 14px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);width:100%}
+.btn{font:400 15px Rubik,sans-serif;background:var(--ink);color:var(--bg);border:0;border-radius:30px;padding:12px 26px;cursor:pointer;justify-self:start;text-decoration:none;display:inline-block}
+dialog{margin:auto;border:0;border-radius:12px;padding:10px;max-width:min(94vw,900px);background:var(--card)}
+dialog::backdrop{background:rgba(20,18,16,.85)}
+dialog img{max-height:78vh;margin:0 auto 10px}
+footer{text-align:center;padding:30px;color:var(--soft);font-size:14px}
+:focus-visible{outline:2px solid var(--gold-ink);outline-offset:3px}
+@media(max-width:1100px){.side{display:none}}
+@media(max-width:600px){
+ header{justify-content:flex-start;overflow-x:auto;gap:22px}
+ section{padding:52px 0}
+ .row{grid-template-columns:1fr;gap:4px}
+ .contacts{flex-direction:column}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.row a[download]{display:inline-block;margin-top:14px;padding:8px 18px;border:1px solid var(--gold);border-radius:30px;font-size:14px;text-decoration:none;color:var(--ink)}
+.row a[download]:hover{background:var(--gold);color:#292624}
+@media(max-width:600px){
+ html{scroll-padding-top:92px}
+ header{flex-wrap:wrap;justify-content:center;gap:2px 16px;padding:8px 12px;overflow:visible}
+ header a{padding:8px 0}
+ #intro{min-height:72svh}
+ h1{line-height:1.7}
+ h2{font-size:28px;margin-bottom:20px}
+ section{padding:44px 0}
+ .certs{grid-template-columns:1fr 1fr;gap:10px}
+ .cert .txt{padding:10px}.cert b{font-size:15px}.cert .soft{font-size:12px}
+ .btn{justify-self:stretch;text-align:center;min-height:46px}
+ #about .btn{display:block}
+}
+.gap{margin-top:16px}
+.more{font-size:19px;margin:24px 0 6px}
+.cert .txt .see{margin-top:10px;color:var(--gold-ink);font-size:13px;text-decoration:underline}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.filters button{font:inherit;font-size:14px;padding:8px 16px;border:1px solid var(--gold);border-radius:30px;background:none;color:var(--ink);cursor:pointer}
+.filters button.on{background:var(--gold);color:#292624}
+#gallery a{text-decoration:none;color:var(--ink)}
+#gallery img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}
+#gallery .txt{display:block}
+#links{display:flex;gap:28px}
+#menu{display:none}
+.steps{display:flex;justify-content:center;gap:10px;margin-bottom:10px}
+.steps[hidden]{display:none}
+dialog form .btn{display:block;margin:0 auto}
+.cert:disabled{cursor:default}
+#gallery img{object-fit:contain;background:#fff}
+@media(max-width:600px){
+ html{scroll-padding-top:52px}
+ header{display:block;padding:4px 16px;text-align:right}
+ #menu{display:inline-block;min-height:44px;background:none;border:0;font:inherit;color:var(--ink);cursor:pointer}
+ #links{display:none;flex-direction:column;gap:0;text-align:left}
+ #links.open{display:flex;max-height:80vh;overflow-y:auto}
+ header #links a{padding:11px 0;font-size:16px;border-top:1px solid var(--line)}
+ .photos{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+ .photos button{width:100%;height:auto;aspect-ratio:4/3}
+ .row a[download]{padding:11px 22px}
+ .filters button{min-height:42px}
+}
+.photos.edu{display:block;margin:10px 0 0}
+.photos.edu button{width:120px;height:90px;aspect-ratio:auto}
+.connect{display:grid;gap:32px;margin-top:28px}
+.connect ul{list-style:none;margin:0 0 20px;padding:0}
+.connect li>*{display:flex;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;overflow-wrap:anywhere;transition:transform .25s,color .25s}
+.connect li a:hover{transform:translateX(4px);color:var(--gold-ink)}
+.connect svg{width:22px;height:22px;flex:none;fill:none;stroke:var(--gold-ink);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.connect small,.connect label{display:block;font-size:13px;color:var(--soft)}
+.connect .resume{display:inline-block;padding:11px 22px;border:1px solid var(--gold);border-radius:30px;color:var(--ink);text-decoration:none;transition:background .25s}
+.connect .resume:hover{background:var(--gold);color:#292624}
+#form{align-content:start;min-width:0}
+#form input,#form textarea{margin-top:6px;transition:border-color .25s}
+#form input:focus,#form textarea:focus{border-color:var(--gold)}
+#form .btn{transition:transform .25s,opacity .25s}
+#form .btn:hover{transform:translateY(-2px)}
+#form .btn:disabled{opacity:.6}
+#status{font-size:14px;min-height:1.4em}
+#status.ok{color:#2f6b3a}
+#status.bad{color:#9b2c20}
+@media(min-width:700px){.connect{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:44px}}
+[hidden]{display:none!important}
+h1{font-size:clamp(27px,8.4vw,44px);line-height:1.35;align-self:center;text-wrap:balance}
+h1 img{width:.95em;height:.95em;border-radius:.2em}
+.q{color:#8d867e}
+@media(min-width:700px){h1{font-size:min(3.6vw,44px);white-space:nowrap}}
+
+#certs{grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:18px;align-items:stretch}
+#certs .cert{display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s}
+#certs .cert:hover{transform:translateY(-3px);border-color:var(--gold);box-shadow:0 8px 22px rgba(41,38,36,.09)}
+#certs .shot{width:100%;padding:8px;border-bottom:1px solid var(--line)}
+#certs .txt{width:100%;flex:1;display:flex;flex-direction:column;gap:4px}
+#certs .see{margin-top:auto;padding-top:8px}
+.lead{list-style:none;border-left:1px solid var(--line);margin-left:15px}
+.lead>li{position:relative;padding:0 0 18px 34px}
+.lead .dot{position:absolute;left:-16px;top:14px;width:31px;height:31px;border-radius:50%;background:var(--bg);border:1px solid var(--gold);display:flex;align-items:center;justify-content:center}
+.lead svg{width:16px;height:16px;fill:none;stroke:var(--gold-ink);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.lead article{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.lead h3{font-size:20px}
+.lead ul{padding-left:18px;margin-top:8px;color:var(--soft)}
+.lead .main article{border-color:var(--gold);border-top-width:4px;padding:24px}
+.lead .main h3{font-size:25px}
+.stats{display:flex;gap:28px;margin-top:14px}
+.stats b{display:block;font:400 34px/1.1 var(--serif);color:var(--gold-ink)}
+.stats span{font-size:13px;color:var(--soft)}
+@media(max-width:600px){#certs{grid-template-columns:1fr 1fr;gap:10px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#about">Skip to content</a>
+<header><button type="button" id="menu" aria-expanded="false" aria-controls="links">☰ Menu</button><nav id="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#work">Work</a><a href="#education">Education</a><a href="#certificates">Certificates</a><a href="#activities">Leadership</a><a href="#contact">Contact</a></nav></header>
+<nav class="side" aria-label="Sections"></nav>
+<main>
+<section id="intro" data-name="Intro">
+ <h1><span class="q">“</span>I’m <img src="intro_1.jpg" alt=""> <em>Yuvan</em><br>a <img src="intro_2.jpg" alt=""> <em>mechanical engineer</em><br>who designs <img src="intro_3.jpg" alt=""> <em>innovative solutions</em><span class="q">”</span></h1>
+ <p class="contacts"><span>Chennai, India</span><a href="mailto:yuvankumarda22@gmail.com">yuvankumarda22@gmail.com</a><a href="tel:+919360609011">+91 93606 09011</a></p>
+</section>
+
+<section id="about" data-name="About">
+ <h2>About</h2>
+ <p>I’m a final-year Mechanical Engineering student at the College of Engineering Guindy, Anna University.</p>
+ <p class="gap">I enjoy understanding how mechanical systems are designed, manufactured and integrated with automation technologies. My interests include mechanical design, manufacturing processes, CNC systems and product development.</p>
+ <p class="gap">During my internship at IIT Madras, I worked on integrating MATLAB/Simulink with a CNC machine. At college, I led a 10-member interdisciplinary team in developing a robotics project.</p>
+ <p class="gap">I’m interested in opportunities involving mechanical design, testing, automation and manufacturing.</p>
+ <p class="soft gap" style="margin-bottom:24px">Hobbies: table tennis and swimming.</p>
+ <a class="btn" href="cv_resume.pdf" download>Download resume</a>
+</section>
+
+<section id="skills" data-name="Skills">
+ <h2>Skills</h2>
+ <div class="row"><span class="meta">Design and CAD</span><p>Creo Parametric · SolidWorks · Fusion 360 · AutoCAD</p></div>
+ <div class="row"><span class="meta">Manufacturing and CNC</span><p>Mastercam · CNC Programming · Mach3 · 3D Printing</p></div>
+ <div class="row"><span class="meta">Simulation and Control</span><p>MATLAB · Simulink · ANSYS</p></div>
+ <div class="row"><span class="meta">Electronics and Computing</span><p>Raspberry Pi · ESP32 · Arduino · Python (Fundamentals)</p></div>
+</section>
+
+<section id="experience" data-name="Experience">
+ <h2>Experience</h2>
+ <div class="row"><span class="meta">May – June 2026<br>Internship</span><div><h3>Digital Twin Research Intern</h3><p class="meta">Indian Institute of Technology Madras</p>
+  <p class="soft">Project: a MATLAB to Mach3 communication network for a CNC digital twin. A Simulink model supplies workpiece dimensions, MATLAB writes the G-code, and Mach3 runs it on the machine.</p>
+  <ul class="soft" style="padding-left:18px;margin-top:8px">
+   <li>Automated Mach3, which offers no external API, in two ways: loading G-code files and sending commands line by line.</li>
+   <li>Wrote adaptive G-code logic that sets the number of cutting passes from the measured workpiece height.</li>
+   <li>Traced motor stalling to the driver’s current setting, and a lost controller connection to a blocked Windows driver, and fixed both.</li>
+  </ul>
+  <div class="photos"><button type="button"><img src="internship_1.jpg" alt="Internship photo 1"></button><button type="button"><img src="internship_2.jpg" alt="Internship photo 2"></button><button type="button"><img src="internship_3.jpg" alt="Internship photo 3"></button><button type="button"><img src="internship_4.jpg" alt="Internship photo 4"></button><button type="button"><img src="internship_5.jpg" alt="Internship photo 5"></button><button type="button"><img src="internship_6.jpg" alt="Internship photo 6"></button><button type="button"><img src="internship_7.jpg" alt="Internship photo 7"></button></div>
+  <a href="internship_report.pdf" download>Download report</a></div></div>
+</section>
+
+<section id="projects" data-name="Projects">
+ <h2>Projects</h2>
+ <div class="row"><span class="meta">2025 – 2026<br>Team lead</span><div><h3>Smart Friendly Robot</h3><p class="soft">Led 10 members from six departments to build a four-wheel robot that talks without the internet, using a language model running on a Raspberry Pi 4. It has a 3D-printed housing, detects faces and obstacles, and drives its motors through an ESP32. Speech recognition was about 90% accurate.</p>
+  <div class="photos"><button type="button"><img src="robot_1.jpeg" alt="Smart Friendly Robot photo 1"></button><button type="button"><img src="robot_2.jpeg" alt="Smart Friendly Robot photo 2"></button><button type="button"><img src="robot_3.jpeg" alt="Smart Friendly Robot photo 3"></button><button type="button"><img src="robot_4.jpeg" alt="Smart Friendly Robot photo 4"></button><button type="button"><img src="robot_5.jpeg" alt="Smart Friendly Robot photo 5"></button><button type="button"><img src="robot_6.jpeg" alt="Smart Friendly Robot photo 6"></button><button type="button"><img src="robot_7.jpeg" alt="Smart Friendly Robot photo 7"></button></div>
+  <a href="smart_robot_report.pdf" download>Download report</a></div></div>
+ <div class="row"><span class="meta">2025<br>Team of 5</span><div><h3>Counterbalance Valve</h3><p class="soft">Designed and tested a hydraulic circuit that stops a heavy load from dropping uncontrollably. The valve spring is set to 3250 PSI against a 2500 PSI system, about a 30% margin.</p>
+  <div class="photos"><button><img src="counterbalance_1.jpg" alt="Counterbalance Valve photo 1"></button><button><img src="counterbalance_2.jpg" alt="Counterbalance Valve photo 2"></button><button><img src="counterbalance_3.jpg" alt="Counterbalance Valve photo 3"></button></div>
+  <a href="cbv_report.pdf" download>Download report</a></div></div>
+ <div class="row"><span class="meta">2025<br>Individual</span><div><h3>Side Stand Accident Preventor</h3><p class="soft">A mechanical linkage that stops the rider from engaging gear while the side stand is down. It needs no electronics.</p>
+  <div class="photos"><button><img src="side_stand_1.jpeg" alt="Side stand photo"></button></div>
+  <a href="side_stand_report.pdf" download>Download report</a></div></div>
+</section>
+
+<section id="work" data-name="Work gallery">
+ <h2>Work gallery</h2>
+ <div class="filters"></div>
+ <div class="certs" id="gallery"></div>
+</section>
+<section id="education" data-name="Education">
+ <h2>Education</h2>
+ <div class="row"><div class="meta">2023–2027<div class="photos edu"><button type="button"><img src="education_1.jpg" alt="Education photo 1"></button></div></div><div><h3>B.E. Mechanical Engineering</h3><p class="soft">College of Engineering Guindy<br>Anna University, Chennai<br>CGPA: 7.63/10<br>Expected graduation: May 2027</p></div></div>
+ <div class="row"><div class="meta">Grade 6–12<div class="photos edu"><button type="button"><img src="education_2.jpg" alt="Education photo 2"></button></div></div><div><h3>Santhome Higher Secondary School</h3><p class="soft">Mylapore, Chennai<br>Classes 11–12: Computer Science stream<br>Physics, Chemistry, Mathematics and Computer Science</p></div></div>
+ <div class="row"><div class="meta">Grade 3–5<div class="photos edu"><button type="button"><img src="education_3.jpg" alt="Education photo 3"></button></div></div><div><h3>St. Thomas Nursery and Primary School</h3><p class="soft">Mylapore, Chennai</p></div></div>
+ <div class="row"><div class="meta">LKG – Grade 3<div class="photos edu"><button type="button"><img src="education_4.jpg" alt="Education photo 4"></button></div></div><div><h3>Sri Venugopal Vidyalaya Matriculation Higher Secondary School</h3><p class="soft">Mandaveli, Chennai</p></div></div>
+</section>
+
+<section id="certificates" data-name="Certificates">
+ <h2>Certificates</h2>
+ <div class="certs" id="certs"></div>
+</section>
+
+<section id="activities" data-name="Leadership">
+ <h2>Leadership</h2>
+ <ol class="lead">
+  <li class="main"><span class="dot"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0M16 5.5a3 3 0 0 1 0 5.5M18 15a6 6 0 0 1 3 5"/></svg></span><article><p class="meta">Smart Friendly Robot · 2025 – 2026</p><h3>Project Team Lead</h3>
+   <div class="stats"><p><b>10</b><span>team members</span></p><p><b>6</b><span>departments</span></p></div>
+   <ul><li>Coordinated collaboration across disciplines.</li><li>Managed project planning and budget.</li><li>Helped coordinate the development of an offline AI-assisted robot.</li></ul>
+   <p style="margin-top:10px"><a href="#projects">See the project</a></p></article></li>
+  <li><span class="dot"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="9" r="6"/><path d="m14 13 6 7"/><circle cx="19" cy="6" r="1.5"/></svg></span><article><p class="meta">College of Engineering Guindy</p><h3>CEG Table Tennis Team Captain</h3><p class="soft">Captained the college team and represented CEG at the inter-zonal level.</p></article></li>
+  <li><span class="dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4h11l-2 4 2 4H5"/></svg></span><article><p class="meta">CTF Club</p><h3>Organizer</h3><p class="soft">Organised cybersecurity challenges and team competitions.</p></article></li>
+  <li><span class="dot"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0M16 5.5a3 3 0 0 1 0 5.5M18 15a6 6 0 0 1 3 5"/></svg></span><article><p class="meta">Kurukshetra</p><h3>Project Team Lead</h3><p class="soft">Coordinated a multidisciplinary team from planning to the final presentation.</p></article></li>
+ </ol>
+ <h3 class="more">Additional activities</h3>
+ <p class="soft">National Sports Organisation member · Literary Club marketing team</p>
+</section>
+
+<section id="languages" data-name="Languages">
+ <h2>Languages</h2>
+ <p>Tamil (native) · English (proficient) · Japanese (beginner)</p>
+</section>
+
+<section id="contact" data-name="Contact">
+ <h2>Let’s Connect</h2>
+ <p class="soft">Have an opportunity, project or engineering idea? I’d be happy to connect and discuss.</p>
+ <div class="connect">
+  <div>
+  <ul>
+   <li><a href="mailto:yuvankumarda22@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span><small>Email</small>yuvankumarda22@gmail.com</span></a></li>
+   <li><a href="tel:+919360609011"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span><small>Phone</small>+91 93606 09011</span></a></li>
+   <li><a href="https://github.com/yuvankumarda22-maker" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.500 1.500-4.500-2.500-6-3m12 5v-3.500c0-1 .1-1.400-.5-2 2.800-.3 5.500-1.400 5.500-6a4.600 4.600 0 0 0-1.300-3.200 4.200 4.200 0 0 0-.1-3.200s-1.100-.3-3.500 1.300a12 12 0 0 0-6.200 0C6.500 2.800 5.400 3.100 5.400 3.100a4.200 4.200 0 0 0-.1 3.200A4.600 4.600 0 0 0 4 9.500c0 4.600 2.700 5.700 5.500 6-.6.6-.6 1.200-.5 2V21"/></svg><span><small>GitHub</small>yuvankumarda22-maker</span></a></li>
+   <li><a href="https://www.linkedin.com/in/yuvankumarda" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v5M8 8v.01M12 16v-5m0 2a2 2 0 0 1 4 0v3"/></svg><span><small>LinkedIn</small>yuvankumarda</span></a></li>
+   <li><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span><small>Location</small>Chennai, India</span></div></li>
+  </ul>
+  <a class="resume" href="cv_resume.pdf" download>Download Resume ↓</a>
+  </div>
+  <form id="form">
+   <label>Name<input name="name" autocomplete="name" required></label>
+   <label>Email<input type="email" name="email" autocomplete="email" required></label>
+   <label>Message<textarea name="message" rows="5" required></textarea></label>
+   <input type="text" name="_honey" tabindex="-1" autocomplete="off" hidden>
+   <button class="btn">Send Message</button>
+   <p id="status" role="status" aria-live="polite"></p>
+  </form>
+ </div>
+</section>
+</main>
+<footer>© 2026 Yuvan Kumar D A</footer>
+<dialog id="view" aria-label="Image viewer"><img alt=""><div class="steps"><button type="button" class="btn" data-step="-1">‹ Previous</button><button type="button" class="btn" data-step="1">Next ›</button></div><form method="dialog"><button class="btn">Close</button></form></dialog>
+
+<script>
+// Add certificates by uploading to the "certificates" folder, named: 2027-01 - Title - Issuer.jpg
+const GITHUB_USER = "", GITHUB_REPO = ""; // only needed on a custom domain
+// [file, title, institution, year]. A card appears only if its file exists. Leave year "" if unsure.
+const CERTS = [
+ ["cert_mastercam.jpg","CNC MasterCAM Training Program","College of Engineering Guindy (AU-FRG Institute for CAD/CAM)","2026"],
+ ["cert_sixsigma.jpg","Six Sigma Yellow Belt","NIQR","2026"],
+ ["cert_cogni.jpg","Foundations of Cognitive Robotics","NPTEL · IIT Kanpur","2025"],
+ ["cert_usability.jpg","Usability Engineering","NPTEL · IIT Guwahati","2026"],
+ ["cert_japanese.jpg","Introduction to Japanese Language and Culture","NPTEL · IIT Kanpur","2026"],
+ ["cert_autocad.jpg","Drafting with AutoCAD 2D","AU-FRG Institute for CAD/CAM","2024"]
+];
+const $ = q => document.querySelector(q), $$ = q => document.querySelectorAll(q);
+const view = $("#view");
+let group = [], at = 0;
+const paint = () => { const i = view.querySelector("img"); i.src = group[at].getAttribute("src"); i.alt = group[at].alt; };
+const show = img => {
+  const box = img.closest(".photos, .certs");
+  group = [...box.querySelectorAll("img")].filter(i => i.naturalWidth || i === img);
+  at = group.indexOf(img); paint();
+  view.querySelector(".steps").hidden = group.length < 2;
+  view.showModal();
+};
+const step = d => { at = (at + d + group.length) % group.length; paint(); };
+view.querySelectorAll("[data-step]").forEach(b => b.onclick = () => step(+b.dataset.step));
+view.addEventListener("keydown", e => { if (e.key === "ArrowLeft") step(-1); if (e.key === "ArrowRight") step(1); });
+let startX = 0;
+view.addEventListener("touchstart", e => startX = e.touches[0].clientX, {passive: true});
+view.addEventListener("touchend", e => { const d = e.changedTouches[0].clientX - startX; if (Math.abs(d) > 50 && group.length > 1) step(d < 0 ? 1 : -1); });
+view.onclick = e => { if (e.target === view) view.close(); };
+
+// if a photo is missing, try other common endings, then hide it
+const variants = f => { const base = f.replace(/\.\w+$/, ""); return [f, ...[".jpg", ".JPG", ".jpeg", ".JPEG", ".png", ".PNG", ".jpg.jpg"].map(e => base + e).filter(v => v !== f)]; };
+const load = (img, list, gone) => {
+  let n = 0;
+  img.onerror = () => { if (++n < list.length) img.src = list[n]; else gone(); };
+  img.src = list[0];
+};
+$$("main img").forEach(i => {
+  const list = [i.getAttribute("src"), i.dataset.alt].filter(Boolean).flatMap(variants);
+  load(i, list, () => (i.closest("button") || i).hidden = true);
+});
+$$(".photos button").forEach(b => { b.type = "button"; b.firstChild.loading = "lazy"; b.onclick = () => show(b.firstChild); });
+
+function addCert([file, title, org, year], first) {
+  const card = document.createElement("button"); card.type = "button"; card.className = "cert"; card.hidden = true;
+  const add = (parent, tag, cls, text) => { const n = document.createElement(tag); n.className = cls || ""; if (text) n.textContent = text; parent.append(n); return n; };
+  const shot = add(card, "span", "shot"), txt = add(card, "span", "txt");
+  add(txt, "b", "", title); add(txt, "span", "soft", org); if (year) add(txt, "span", "meta", year);
+  add(txt, "span", "see", "View Certificate");
+  const paths = list => ["certificates/", ""].flatMap(d => list.map(f => d + encodeURIComponent(f)));
+  const base = file.replace(/\.\w+$/, "");
+  const usePdf = async () => {
+    shot.remove();
+    for (const p of paths([base + ".pdf"])) {
+      try { if ((await fetch(p, {method: "HEAD"})).ok) { card.onclick = () => window.open(p, "_blank", "noopener"); card.hidden = false; return; } } catch (e) {}
+    }
+    card.remove();
+  };
+  if (/\.pdf$/i.test(file)) usePdf();
+  else {
+    const img = new Image(); img.alt = title; shot.append(img);
+    img.onload = () => card.hidden = false;
+    load(img, paths(variants(file)), usePdf);
+    card.onclick = () => show(img);
+  }
+  $("#certs")[first ? "prepend" : "append"](card);
+}
+CERTS.forEach(c => addCert(c));
+(async () => {
+  const pages = location.hostname.endsWith(".github.io");
+  const user = GITHUB_USER || (pages && location.hostname.split(".")[0]);
+  if (!user) return;
+  const repo = GITHUB_REPO || location.pathname.split("/").filter(p => p && !p.includes("."))[0] || user + ".github.io";
+  try {
+    const r = await fetch(`https://api.github.com/repos/${user}/${repo}/contents/certificates`);
+    if (!r.ok) return;
+    (await r.json()).filter(f => /\.(jpe?g|png|webp|pdf)$/i.test(f.name) && !CERTS.some(c => c[0] === f.name) && f.name !== "cert_sports.jpg")
+      .sort((a, b) => a.name.localeCompare(b.name))
+      .forEach(f => {
+        const p = f.name.replace(/\.\w+$/, "").split(" - ");
+        const date = /^\d{4}-\d{2}/.test(p[0]) ? p.shift() : "";
+        addCert([f.name, p[0] || f.name, p.slice(1).join(" - "), date.slice(0, 4)], true);
+      });
+  } catch (e) {}
+})();
+
+// side navigation
+const side = $(".side");
+$$("section").forEach(s => { const a = document.createElement("a"); a.href = "#" + s.id; a.textContent = s.dataset.name; side.append(a); });
+const spy = () => {
+  let cur = "intro";
+  $$("section").forEach(s => { if (s.getBoundingClientRect().top < innerHeight * .4) cur = s.id; });
+  if (innerHeight + scrollY >= document.body.scrollHeight - 4) cur = "contact";
+  side.querySelectorAll("a").forEach(a => a.classList.toggle("on", a.hash === "#" + cur));
+};
+addEventListener("scroll", spy, {passive: true}); spy();
+
+$("#form").onsubmit = async e => {
+  e.preventDefault();
+  const f = e.target, btn = f.querySelector("button"), out = $("#status");
+  const say = (text, state) => { out.textContent = text; out.className = state; };
+  const data = Object.fromEntries(new FormData(f));
+  data._subject = "Portfolio message from " + data.name;
+  btn.disabled = true; btn.textContent = "Sending…"; say("", "");
+  try {
+    const r = await fetch("https://formsubmit.co/ajax/yuvankumarda22@gmail.com", {
+      method: "POST",
+      headers: {"Content-Type": "application/json", "Accept": "application/json"},
+      body: JSON.stringify(data)
+    });
+    const j = await r.json();
+    if (!r.ok || String(j.success) !== "true") throw new Error(j.message);
+    f.reset(); say("Thank you. Your message has been sent.", "ok");
+  } catch {
+    say("Sorry, your message could not be sent. Please email yuvankumarda22@gmail.com.", "bad");
+  }
+  btn.disabled = false; btn.textContent = "Send Message";
+};
+
+const menu = $("#menu"), links = $("#links");
+const setMenu = open => { links.classList.toggle("open", open); menu.setAttribute("aria-expanded", open); };
+menu.onclick = () => setMenu(!links.classList.contains("open"));
+links.onclick = () => setMenu(false);
+addEventListener("keydown", e => { if (e.key === "Escape") setMenu(false); });
+</script>
+
+<script>
+// Add one line per item: [type, title, preview image, file to open (PDF, video or image)]
+// Put the files in a folder called "work" on GitHub.
+const WORK = [
+  ["MATLAB", "MATLAB Onramp · MathWorks · 2026", "matlab_onramp.png", "matlab_onramp.png"],
+  ["Simulink", "Simulink Onramp · MathWorks · 2026", "simulink_onramp.png", "simulink_onramp.png"],
+  ["Simulink", "Simulink Fundamentals · MathWorks · 2026", "simulink_fundamentals.png", "simulink_fundamentals.png"],
+  // ["Drawings", "Valve body drawing", "work/valve.png", "work/valve.pdf"],
+];
+(() => {
+  const types = ["Drawings", "3D models", "MATLAB", "Simulink", "ANSYS"];
+  const bar = document.querySelector("#work .filters"), box = document.querySelector("#gallery");
+  const show = t => {
+    const items = WORK.filter(w => t === "All" || w[0] === t);
+    box.innerHTML = items.length ? items.map(w => `<a class="cert" href="${w[3]}" target="_blank" rel="noopener"><img src="${w[2]}" alt="${w[1]}"><span class="txt"><b>${w[1]}</b><br><span class="soft">${w[0]}</span></span></a>`).join("") : '<p class="soft">Coming soon.</p>';
+    [...bar.children].forEach(b => b.classList.toggle("on", b.textContent === t));
+  };
+  ["All", ...types.filter(t => WORK.some(w => w[0] === t))].forEach(t => { const b = document.createElement("button"); b.textContent = t; b.onclick = () => show(t); bar.append(b); });
+  show("All");
+  box.addEventListener("click", e => {
+    const a = e.target.closest("a");
+    if (!a || !/\.(png|jpe?g|webp)$/i.test(a.getAttribute("href"))) return;
+    e.preventDefault();
+    const v = document.querySelector("#view"), big = v.querySelector("img");
+    big.src = a.getAttribute("href"); big.alt = a.querySelector("b").textContent;
+    group = [big]; at = 0;
+    v.querySelector(".steps").hidden = true; v.showModal();
+  });
+})();
+</script>
+</body>
+</html>
